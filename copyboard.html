@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Copy–Paste Helper</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="stylecopystyle.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Copy–Paste Helper</h1>
+    <p class="subtitle">Uses <code>navigator.clipboard</code> to copy & paste text.</p>
+
+    <div class="card">
+      <textarea
+        id="textArea"
+        rows="8"
+        placeholder="Type or paste something here..."
+      ></textarea>
+
+      <div class="buttons">
+        <button id="copyBtn">Copy Text</button>
+        <button id="pasteBtn">Paste Text</button>
+      </div>
+
+      <p id="status" class="status" aria-live="polite"></p>
+    </div>
+
+    <p class="note">
+      Note: Clipboard features work only on secure contexts
+      (HTTPS or <code>localhost</code>).
+    </p>
+  </div>
+
+  <script src="copyboard.js"></script>
+</body>
+</html>
